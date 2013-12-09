@@ -26,10 +26,10 @@ things will continue to be just peachy.
 
 # Installation
 
-- for the moment, download the .deb [packages]
+- for the moment, download the [.deb packages] locally
 - run `dpkg -R -i <path_to_deb_files>` 
 
-[packages]: http://people.apache.org/~dch/wip/couchdb-1-5.0-ubuntu-precise-packages/
+[.deb packages]: http://people.apache.org/~dch/wip/couchdb-1-5.0-ubuntu-precise-packages/
 
 # Removal
 
