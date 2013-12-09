@@ -39,8 +39,11 @@ bzr whoami "Dave Cottlehuber <dch@jsonified.com>"
 ## grab the source & compile a version
 
 ```
+export BUILD=~/build
+mkdir -p $BUILD
+cd $BUILD
 wget http://tweedo.com/mirror/apache/couchdb/source/1.5.0/apache-couchdb-1.5.0.tar.gz
-cd ~/ && rm -rf ./apache-couchdb-1.5.0 ; \
+rm -rf $BUILD/apache-couchdb-1.5.0 ; \
   tar xzf apa*.gz && \
   cd apa* && \
   ./configure && make && sudo make install
@@ -48,20 +51,21 @@ cd ~/ && rm -rf ./apache-couchdb-1.5.0 ; \
 ## get bzr to build the package
 
 ```
-(cd ~; bzr dh-make apache-couchdb 1.5.0 apache-couchdb-1.5.0.tar.gz)
+(cd $BUILD; bzr dh-make apache-couchdb 1.5.0 apache-couchdb-1.5.0.tar.gz)
 ```
 
 The above will take a fair bit of time.
 
 ## tweak package as required
 
-Inside `~/apache-couchdb` there will now be a `./debian/` folder.
+Inside `$BUILD/apache-couchdb` there will now be a `./debian/` folder.
 
-Prune liberally. This is the hardest step as there's really no firm
+Import latest upstream package, and prune liberally.
+This is the hardest step as there's really no firm
 guidance that I could refer to.
 
 The end result will be this repo, or close to it.
 
-See [Testing the package](https://github.com/dch/couchdb-launchpad/wiki/testing-the-package)
+See [testing the package](https://github.com/dch/couchdb-launchpad/wiki/testing-the-package)
 for next steps.
 
