@@ -24,4 +24,21 @@ We are now ready to test the package definitions:
 
     bzr builddeb -- -us -uc
 
+## grab the packages
+
+After a wee while, a suitable set of packages will be deposited
+into `~/build-area/`, you can rsync the `.deb` files anywhere
+and test them.
+
+## a quick test
+
+Make sure that dependencies are met beforehand, as `dpkg` won't
+take care of that, and that previous versions of your package
+are removed first via `apt-get remove <old-package>`.
+
+After running `dpkg -R -i <path_to_deb_files>`, check that all
+the files and scripts are present, and that core functionality
+works as expected.
+
+
 
