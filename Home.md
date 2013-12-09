@@ -27,6 +27,8 @@ things will continue to be just peachy.
 # Installation
 
 - for the moment, download the [.deb packages] locally
+- install the dependencies as `dpkg` can't do that for you:
+  `apt-get install -y erlang-eunit erlang-os-mon erlang-tools erlang-asn1`
 - run `dpkg -R -i <path_to_deb_files>` 
 
 [.deb packages]: http://people.apache.org/~dch/wip/couchdb-1-5.0-ubuntu-precise-packages/
