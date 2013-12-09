@@ -55,3 +55,13 @@ The above will take a fair bit of time.
 
 ## tweak package as required
 
+Inside `~/apache-couchdb` there will now be a `./debian/` folder.
+
+Prune liberally. This is the hardest step as there's really no firm
+guidance that I could refer to.
+
+The end result will be this repo, or close to it.
+
+See [Testing the package](https://github.com/dch/couchdb-launchpad/wiki/testing-the-package)
+for next steps.
+
