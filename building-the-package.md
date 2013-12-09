@@ -2,7 +2,7 @@ Assuming you have a suitably bootstrapped ubuntu 12.04 for CouchDB, then follow 
 
 ## prep the box
 
-Either use dch's ansible (playbook)[https://github.com/dch/couchdb-launchpad/wiki/ansible]
+Either use dch's ansible [playbook](https://github.com/dch/couchdb-launchpad/wiki/ansible)
 or go doge in the shell:
 
 ```bash
@@ -17,8 +17,8 @@ apt-get install -q -y libmozjs185-dev libicu-dev curl libcurl4-openssl-dev \
 # docs stuff
 apt-get install -q -y libtool help2man python-pip
 # we skip sphinx & tex stuff as we will be building from release tarball 
-#   sudo pip install -U python-sphinx python-pygments texinfo
-#   apt-get install -q -y \
+#   sudo pip install -U python-sphinx python-pygments 
+#   apt-get install -q -y texinfo \
 #    texlive-latex-base texlive-latex-recommended texlive-latex-extra texlive-fonts-recommended
 # packaging tools
 apt-get install -q -y \
