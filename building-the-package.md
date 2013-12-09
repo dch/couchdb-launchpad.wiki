@@ -1,6 +1,6 @@
-Assuming you have a suitably bootstrapped ubuntu 12.04 for CouchDB, then follow these steps:
-
 ## prep the box
+
+This assumes you have a suitable vanilla ubuntu 12.04.
 
 Either use dch's ansible [playbook](https://github.com/dch/couchdb-launchpad/wiki/ansible)
 or go doge in the shell:
