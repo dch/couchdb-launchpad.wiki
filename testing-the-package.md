@@ -1,7 +1,7 @@
 ## get the package rules into bzr
 
     git clone git://github.com/dch/couchdb-launchpad.git $BUILD/apache-couchdb
-    cd ~/apache-couchdb
+    cd $BUILD/apache-couchdb
     echo .git >> .bzrignore
     bzr init
     bzr add .
