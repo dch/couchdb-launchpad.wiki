@@ -1,3 +1,10 @@
+## set up gpg signing
+
+- transfer your gpg keys, tip [here](http://montemazuma.wordpress.com/2010/03/01/moving-a-gpg-key-privately/)
+- specify the default key, the normal gnupg config is ignored
+  by packaging tools
+  `echo export DEBSIGN_KEYID=04F4EE9B >> ~/.devscripts`
+
 ## get the package rules into bzr
 
     git clone git://github.com/dch/couchdb-launchpad.git $BUILD/apache-couchdb
