@@ -49,7 +49,7 @@ works as expected.
 
 ## doing it properly
 
-    cd ~/apache-couchdb
+    cd $BUILD/apache-couchdb
     bzr builddeb -S
-    cd ~/build-area
+    cd $BUILD/build-area
     pbuilder-dist precise build *.dsc
