@@ -5,6 +5,13 @@
   by packaging tools
   `echo export DEBSIGN_KEYID=04F4EE9B >> ~/.devscripts`
 
+## set up cached release
+
+Apparently you can use a newer Ubuntu or Debian to create older
+packages. I wish I'd known that earlier.
+
+   cd ~ && pbuilder-dist precise create
+
 ## get the package rules into bzr
 
     git clone git://github.com/dch/couchdb-launchpad.git $BUILD/apache-couchdb
@@ -40,5 +47,9 @@ After running `dpkg -R -i <path_to_deb_files>`, check that all
 the files and scripts are present, and that core functionality
 works as expected.
 
+## doing it properly
 
-
+    cd ~/apache-couchdb
+    bzr builddeb -S
+    cd ~/build-area
+    pbuilder-dist precise build *.dsc
