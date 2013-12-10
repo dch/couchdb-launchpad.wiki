@@ -3,7 +3,11 @@
 - transfer your gpg keys, tip [here](http://montemazuma.wordpress.com/2010/03/01/moving-a-gpg-key-privately/)
 - specify the default key, the normal gnupg config is ignored
   by packaging tools
-  `echo export DEBSIGN_KEYID=04F4EE9B >> ~/.devscripts`
+- inform packaging tools of our name
+
+        echo DEBSIGN_KEYID=04F4EE9B >> ~/.devscripts
+        echo 'export DEBFULLNAME="Dave Cottlehuber"' >> ~/.bash_aliases
+        echo 'export DEBEMAIL="dch@apache.org"'  >> ~/.bash_aliases
 
 ## set up cached release
 
