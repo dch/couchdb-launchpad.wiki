@@ -10,7 +10,7 @@
 Apparently you can use a newer Ubuntu or Debian to create older
 packages. I wish I'd known that earlier.
 
-   cd ~ && pbuilder-dist precise create
+    cd ~ && pbuilder-dist precise create
 
 ## get the package rules into bzr
 
