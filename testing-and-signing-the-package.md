@@ -53,7 +53,17 @@ works as expected.
 
 ## doing it properly
 
+You'll need to undo the sed work from earlier, and then rebuild
+with the gpg signing on the way past.
+
     cd $BUILD/apache-couchdb
     bzr builddeb -S
     cd $BUILD/build-area
     pbuilder-dist precise build *.dsc
+
+## uploading the ppa
+
+The version should change after each update, note you can use
+`dch` tool to apply these easily.
+
+    dput ppa:couchdb/ppa apache-couchdb_1.5.0-0ubuntu1_source.changes
