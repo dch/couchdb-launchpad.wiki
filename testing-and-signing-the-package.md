@@ -56,6 +56,7 @@ works as expected.
 You'll need to undo the sed work from earlier, and then rebuild
 with the gpg signing on the way past.
 
+    export BUILD=~/build
     cd $BUILD/apache-couchdb
     bzr builddeb -S
     cd $BUILD/build-area
@@ -64,6 +65,15 @@ with the gpg signing on the way past.
 ## uploading the ppa
 
 The version should change after each update, note you can use
-`dch` tool to apply these easily.
+`dch` tool to apply these easily, it will bump the `ubuntu#`
+version:
 
-    dput ppa:couchdb/ppa apache-couchdb_1.5.0-0ubuntu1_source.changes
+    dput ppa:couchdb/dev apache-couchdb_1.5.0-0ubuntu2_source.changes
+
+## installing the built ppa
+
+```
+add-apt-repository ppa:couchdb/dev
+apt-get update
+apt-get remove couchdb couchdb-bin couchdb-common
+apt-get install couchdb
