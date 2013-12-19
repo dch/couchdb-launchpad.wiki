@@ -29,6 +29,9 @@ While we are working we will disable tests:
 
     sed -i s/disable-init/disable-init\ --disable-tests/ debian/rules
 
+When the final push is done to bzr/launchpad the full tests
+will be run anyway.
+
 ## test the build
 
 We are now ready to test the package definitions:
@@ -50,6 +53,28 @@ are removed first via `apt-get remove <old-package>`.
 After running `dpkg -R -i <path_to_deb_files>`, check that all
 the files and scripts are present, and that core functionality
 works as expected.
+
+## compare file list
+
+Do a source build:
+
+```
+tar xzf apache-couchdb-1.5.0.tar.gz
+cd apa*
+./configure --prefix=/usr --disable-launchd --disable-init
+make && make DESTDIR=$HOME/install install
+cd $HOME/install
+find . -type f -print > $HOME/make.lst
+```
+
+Dump the package contents:
+
+```
+for package in couchdb-common couchdb couchdb-bin; do dpkg -L $package >> $HOME/pkg-tmp.lst ; done
+sort $HOME/pkg-tmp.lst > $HOME/packaged.lst
+```
+
+And diff the two. Is everything in the right place, is anything missing? Does `couchdb-bin` contain all binaries?
 
 ## doing it properly
 
