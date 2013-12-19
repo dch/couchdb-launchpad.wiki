@@ -73,7 +73,8 @@ version:
 ## installing the built ppa
 
 ```
-add-apt-repository ppa:couchdb/dev
-apt-get update
-apt-get remove couchdb couchdb-bin couchdb-common
-apt-get install couchdb
+apt-get install python-software-properties -y
+add-apt-repository ppa:couchdb/dev -y
+apt-get update -y
+apt-get remove couchdb couchdb-bin couchdb-common -y
+apt-get install couchdb -y
