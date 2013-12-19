@@ -61,7 +61,7 @@ Do a source build:
 ```
 tar xzf apache-couchdb-1.5.0.tar.gz
 cd apa*
-./configure --prefix=/usr --disable-launchd --disable-init
+./configure --disable-launchd --disable-init
 make && make DESTDIR=$HOME/install install
 cd $HOME/install
 find . -type f -print > $HOME/make.lst
