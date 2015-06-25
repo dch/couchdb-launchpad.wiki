@@ -32,8 +32,8 @@ sudo pip install http
 ## set up bzr
 
 ```
-bzr launchpad-login jsonified
-bzr whoami "Dave Cottlehuber <dch@jsonified.com>"
+bzr launchpad-login skunkwerks
+bzr whoami "Dave Cottlehuber <dch@apache.org>"
 ```
 
 ## grab the source & compile a version
@@ -42,8 +42,8 @@ bzr whoami "Dave Cottlehuber <dch@jsonified.com>"
 export BUILD=~/build
 mkdir -p $BUILD
 cd $BUILD
-wget http://tweedo.com/mirror/apache/couchdb/source/1.5.0/apache-couchdb-1.5.0.tar.gz
-rm -rf $BUILD/apache-couchdb-1.5.0 ; \
+wget http://tweedo.com/mirror/apache/couchdb/source/1.6.1/apache-couchdb-1.6.1.tar.gz
+rm -rf $BUILD/apache-couchdb-1.6.1 ; \
   tar xzf apa*.gz && \
   cd apa* && \
   ./configure && make && sudo make install
@@ -51,7 +51,7 @@ rm -rf $BUILD/apache-couchdb-1.5.0 ; \
 ## get bzr to build the package
 
 ```
-(cd $BUILD; bzr dh-make apache-couchdb 1.5.0 apache-couchdb-1.5.0.tar.gz)
+(cd $BUILD; bzr dh-make apache-couchdb 1.6.1 apache-couchdb-1.6.1.tar.gz)
 ```
 
 The above will take a fair bit of time.
