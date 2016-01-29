@@ -1,6 +1,6 @@
 ## prep the box
 
-This assumes you have a suitable vanilla ubuntu 12.04.
+This assumes you have a suitable vanilla ubuntu 15.10.
 
 Either use dch's ansible [playbook](https://github.com/dch/couchdb-launchpad/wiki/ansible)
 or go doge in the shell:
@@ -42,7 +42,7 @@ bzr whoami "Dave Cottlehuber <dch@apache.org>"
 export BUILD=~/build
 mkdir -p $BUILD
 cd $BUILD
-wget http://tweedo.com/mirror/apache/couchdb/source/1.6.1/apache-couchdb-1.6.1.tar.gz
+curl -LO http://www.us.apache.org/dist/couchdb/source/1.6.1/apache-couchdb-1.6.1.tar.gz
 rm -rf $BUILD/apache-couchdb-1.6.1 ; \
   tar xzf apa*.gz && \
   cd apa* && \
